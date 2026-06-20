@@ -1,0 +1,16 @@
+[build]
+# Incremental compilation for faster dev builds
+incremental = true
+
+[target.'cfg(all())']
+rustflags = [
+    "-Wmissing_docs",
+    "-Wrust_2018_idioms",
+]
+
+[alias]
+t = "test"
+tt = "test -- --nocapture"
+c = "clippy -- -D warnings"
+f = "fmt"
+fc = "fmt --check"

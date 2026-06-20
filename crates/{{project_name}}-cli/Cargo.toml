@@ -1,0 +1,22 @@
+[package]
+name = "{{project_name}}-cli"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+repository.workspace = true
+authors.workspace = true
+description = "CLI binary for {{project_name}}"
+
+[[bin]]
+name = "{{project_name}}-cli"
+path = "src/main.rs"
+
+[dependencies]
+{{project_name}}-core = { workspace = true }
+{{project_name}}-runtime = { workspace = true }
+tokio = { workspace = true }
+clap = { workspace = true }
+anyhow = { workspace = true }
+tracing = { workspace = true }
+tracing-subscriber = { workspace = true }

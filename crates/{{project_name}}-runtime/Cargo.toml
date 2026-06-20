@@ -1,0 +1,23 @@
+[package]
+name = "{{project_name}}-runtime"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+repository.workspace = true
+authors.workspace = true
+description = "Runtime: backends, integrations, external dependencies"
+
+[lib]
+name = "{{project_name_underscores}}_runtime"
+path = "src/lib.rs"
+
+[dependencies]
+{{project_name}}-core = { workspace = true }
+tokio = { workspace = true }
+serde = { workspace = true }
+thiserror = { workspace = true }
+tracing = { workspace = true }
+
+[dev-dependencies]
+tokio = { workspace = true, features = ["test-util", "macros"] }

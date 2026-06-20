@@ -1,0 +1,35 @@
+# Rust
+/target/
+**/*.rs.bk
+*.pdb
+
+# Cargo
+Cargo.lock  # Keep for binaries, remove for libraries
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# sqlx offline cache
+.sqlx/
+
+# Build artifacts
+/dist/
+/build/
+*.d
+
+# Coverage
+*.lcov
+tarpaulin-report.html
